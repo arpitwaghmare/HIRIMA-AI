@@ -1,0 +1,246 @@
+/* HIRIMA AI - Global Layout */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #111111;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+}
+/* Sidebar Layout */
+
+.sidebar {
+  width: 260px;
+  min-height: 100vh;
+  background-color: #191919;
+  border-right: 1px solid #2a2a2a;
+  padding: 24px 18px;
+
+  display: flex;
+  flex-direction: column;
+}
+
+/* Sidebar Header */
+
+.sidebar-header {
+  margin-bottom: 30px;
+}
+
+.sidebar-header h2 {
+  font-size: 22px;
+  letter-spacing: 2px;
+  color: #c6a76a;
+}
+
+/* New Chat Button */
+
+.new-chat-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #c6a76a;
+  color: #111111;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Chat History */
+
+.chat-history {
+  margin-top: 30px;
+}
+
+.chat-history h4 {
+  color: #888888;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.chat-item {
+  padding: 12px;
+  color: #cccccc;
+  font-size: 14px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.chat-item:hover {
+  background-color: #292929;
+}
+
+/* Sidebar Footer */
+
+.sidebar-footer {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sidebar-footer button {
+  padding: 11px;
+  text-align: left;
+  background: transparent;
+  color: #cccccc;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.sidebar-footer button:hover {
+  background-color: #292929;
+}
+/* Main Application Layout */
+
+.app-layout {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Main Chat Area */
+
+.chat-area {
+  flex: 1;
+  min-width: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #111111;
+}
+
+/* Chat Header */
+
+.chat-header {
+  height: 70px;
+  padding: 0 30px;
+  border-bottom: 1px solid #2a2a2a;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.chat-header h2 {
+  color: #F7F4ED;
+  font-size: 20px;
+}
+
+.chat-header span {
+  color: #C6A76A;
+  font-size: 13px;
+}
+
+/* Welcome Section */
+
+.welcome-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 12px;
+}
+
+.welcome-section h1 {
+  color: #F7F4ED;
+  font-size: 32px;
+}
+
+.welcome-section p {
+  color: #999999;
+  font-size: 16px;
+}
+
+/* Chat Input */
+
+.chat-input-container {
+  width: 80%;
+  max-width: 750px;
+  margin: 0 auto 35px;
+  padding: 12px;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  background-color: #191919;
+  border: 1px solid #333333;
+  border-radius: 14px;
+}
+
+.chat-input-container textarea {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  resize: none;
+  color: #F7F4ED;
+  font-size: 15px;
+  padding: 10px;
+}
+
+.chat-input-container textarea::placeholder {
+  color: #777777;
+}
+
+.send-btn {
+  width: 38px;
+  height: 38px;
+  border: none;
+  border-radius: 9px;
+  background-color: #C6A76A;
+  color: #111111;
+  font-size: 22px;
+  font-weight: bold;
+}
+/* Messages Container */
+
+.messages-container {
+  flex: 1;
+  width: 80%;
+  max-width: 750px;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Individual Messages */
+
+.message {
+  max-width: 75%;
+  padding: 12px 16px;
+  border-radius: 12px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* User Message */
+
+.message.user {
+  align-self: flex-end;
+  background-color: #C6A76A;
+  color: #111111;
+}
+
+/* AI Message */
+
+.message.assistant {
+  align-self: flex-start;
+  background-color: #191919;
+  color: #F7F4ED;
+  border: 1px solid #333333;
+}
